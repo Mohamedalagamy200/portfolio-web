@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#172554"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<circle cx="1050" cy="90" r="190" fill="#ffffff" opacity="0.08"/>
+<circle cx="120" cy="610" r="230" fill="#ffffff" opacity="0.06"/>
+<text x="90" y="240" font-family="Arial, sans-serif" font-size="110" fill="#ffffff" opacity="0.9">★★★★★</text>
+<text x="90" y="390" font-family="Arial, sans-serif" font-size="62" font-weight="bold" fill="#ffffff">Book Reviews API</text>
+<text x="90" y="465" font-family="Arial, sans-serif" font-size="36" fill="#e0f2fe">Node.js · Express · REST API</text>
+<text x="90" y="545" font-family="Arial, sans-serif" font-size="28" fill="#ffffff" opacity="0.75">IBM Full Stack Software Developer — Final Project</text>
+</svg>
